@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> Wind Turbine</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7fdf9;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: #1c7c54;
+      color: white;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h2 {
+      font-size: 1.5rem;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 10px;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .hero {
+      text-align: center;
+      padding: 60px 20px;
+      background: #e7f6ee;
+    }
+    .hero h1 {
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      color: #444;
+    }
+    .section {
+      padding: 50px 30px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    .specs, .advantages, .production {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .card h3 {
+      margin-bottom: 10px;
+      color: #1c7c54;
+    }
+    footer {
+      background: #1c7c54;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h2>Leitwind</h2>
+    <nav>
+      <a href="#specs">Specs</a>
+      <a href="#advantages">Advantages</a>
+      <a href="#production">Production</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1> Wind Turbine</h1>
+    <p>Smallest 250-500 kW turbine with minimal visual impact</p>
+  </section>
+
+  <!-- Specs Section -->
+  <section id="specs" class="section">
+    <h2 style="text-align:center; margin-bottom:30px;">Technical Specifications</h2>
+    <div class="specs">
+      <div class="card"><h3>Rated Power</h3><p>250 – 500 kW</p></div>
+      <div class="card"><h3>Rotor Diameter</h3><p>42 m</p></div>
+      <div class="card"><h3>Tower Height</h3><p>28.4 m / 39 m</p></div>
+      <div class="card"><h3>Cut-in Wind Speed</h3><p>2.5 m/s</p></div>
+      <div class="card"><h3>Cut-out Wind Speed</h3><p>20 m/s</p></div>
+      <div class="card"><h3>Availability</h3><p>97% approx.</p></div>
+    </div>
+  </section>
+
+  <!-- Advantages Section -->
+  <section id="advantages" class="section" style="background:#f0faf5;">
+    <h2 style="text-align:center; margin-bottom:30px;">Key Advantages</h2>
+    <div class="advantages">
+      <div class="card"><h3>Low Visual Impact</h3><p>Designed to blend with the environment.</p></div>
+      <div class="card"><h3>Fast Installation</h3><p>Quick setup saves time and costs.</p></div>
+      <div class="card"><h3>High Efficiency</h3><p>Operates efficiently even at low wind speeds.</p></div>
+      <div class="card"><h3>Reliable</h3><p>Proven availability of ~97%.</p></div>
+    </div>
+  </section>
+
+  <!-- Production Section -->
+  <section id="production" class="section">
+    <h2 style="text-align:center; margin-bottom:30px;">Annual Energy Production</h2>
+    <div class="production">
+      <div class="card"><h3>At 6 m/s</h3><p>~872 MWh/year</p></div>
+      <div class="card"><h3>At 7.5 m/s</h3><p>~1653 MWh/year</p></div>
+      <div class="card"><h3>At 8.5 m/s</h3><p>~2145 MWh/year</p></div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <p>© 2025 Wind Energy Project | Contact: wind@windturbine.com</p>
+  </footer>
+</body>
+</html>

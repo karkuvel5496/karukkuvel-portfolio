@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Second Hand Bikes</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+    body {
+      background: #f9f9f9;
+      color: #333;
+    }
+    /* Navbar */
+    header {
+      background: #007b3e;
+      padding: 15px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: #fff;
+    }
+    header h1 {
+      font-size: 24px;
+    }
+    nav ul {
+     display: flex;
+      list-style: none;
+    }
+    nav ul li {
+      margin: 0 15px;
+    }
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav ul li a:hover {
+      text-decoration: underline;
+    }
+    /* Banner */
+    .banner {
+      background: url('https://images.unsplash.com/photo-1587080413959-b93fbe9da2e9') no-repeat center center/cover;
+      height: 60vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-align: center;
+    }
+    .banner h2 {
+      font-size: 40px;
+      background: rgba(0, 0, 0, 0.5);
+      padding: 15px 25px;
+      border-radius: 10px;
+    }
+    /* Sections */
+    section {
+      padding: 40px 60px;
+    }
+    section h3 {
+      margin-bottom: 20px;
+      font-size: 28px;
+      color: #007b3e;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    .card h4 {
+      margin: 10px 0;
+      font-size: 20px;
+    }
+    .card p {
+      color: #555;
+    }
+    .card button {
+      margin-top: 10px;
+      padding: 8px 15px;
+      background: #007b3e;
+      border: none;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .card button:hover {
+      background: #005f2e;
+    }
+    /* Footer */
+    footer {
+      background: #007b3e;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <h1>BikeHub</h1>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Buy Bike</a></li>
+        <li><a href="#">Sell Bike</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">About Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+ 
+
+  <!-- Best Deals Section -->
+  <section>
+    <h3>🔥 Best Deals Today</h3>
+    <div class="grid">
+      <div class="card">
+        <img src="royal.jpg" alt="bike">
+        <h4>Royal Enfield Classic</h4>
+        <p>2019 • ₹95,000</p>
+        <button>View Details</button>
+      </div>
+      <div class="card">
+        <img src="honda.jpg" alt="bike">
+        <h4>Honda Shine</h4>
+        <p>2020 • ₹55,000</p>
+        <button>View Details</button>
+      </div>
+      <div class="card">
+        <img src="bajaj.jpg" alt="bike">
+        <h4>Bajaj Pulsar</h4>
+        <p>2018 • ₹65,000</p>
+        <button>View Details</button>
+      </div>
+       <div class="card">
+        <img src="spl.jpg" alt="bike">
+        <h4>Splender</h4>
+        <p>2018 • ₹45,000</p>
+        <button>View Details</button>
+      </div>
+       <div class="card">
+        <img src="duke.jpg" alt="bike">
+        <h4>Duke</h4>
+        <p>2024 • ₹1,00,000</p>
+        <button>View Details</button>
+      </div>
+       <div class="card">
+        <img src="r15.jpg" alt="bike">
+        <h4>R15 V3</h4>
+        <p>2024 • ₹1,20,000</p>
+        <button>View Details</button>
+      </div>
+       <div class="card">
+        <img src="apac.jpg" alt="bike">
+        <h4>Tvs Abache</h4>
+        <p>2020 • ₹80,000</p>
+        <button>View Details</button>
+      </div>
+       <div class="card">
+        <img src="xl.jpg" alt="bike">
+        <h4>XL 100</h4>
+        <p>2023 • ₹35,000</p>
+        <button>View Details</button>
+      </div>
+       <div class="card">
+        <img src="NS.jpg" alt="bike">
+        <h4>Bajaj NS</h4>
+        <p>2019 • ₹90,000</p>
+        <button>View Details</button>
+      </div>
+       <div class="card">
+        <img src="ola.jpg" alt="bike">
+        <h4>OLA E-Bike</h4>
+        <p> 2024 • ₹70,000</p>
+        <button>View Details</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 BikeHub. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
